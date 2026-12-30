@@ -1,0 +1,33 @@
+{
+    "source": "https://subway-ganhos.vercel.app/",
+    "rippedAt": "2026-12-30T20:45:40+00:00",
+    "files": [
+        "index.html",
+        "assets/index-QEpHaIOk.js",
+        "assets/styles-CWtWOmXE.css",
+        "assets/routes--lgMOw0p.js",
+        "assets/subway-cash-logo-DXoTBX9r.js",
+        "assets/loader-circle-qsy3KM85.js",
+        "favicon.png",
+        "_external/scripts.converteai.net/56960d28-d1e6-4373-adb0-f805af2ac559/players/6b24a2c2bcdb38db0d63610d/v4/player.js",
+        "_external/scripts.converteai.net/lib/js/smartplayer-wc/v4/smartplayer.js",
+        "_external/cdn.converteai.net/56960d28-d1e6-4373-adb0-f805af2ac559/6b24a255e0b975fc4cb4ef6b/main.m3u8",
+        "_external/pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_0w13fp5p3c8hhaa0gzab64h0fz/03ab225cf66bd2bddcd148c93a60f396_1797093478049.png",
+        "assets/subway-cash-logo-m_tUAtHN.png",
+        "assets/final-CdPeY0y4.js",
+        "assets/saque-BliajNtx.js",
+        "_external/images.converteai.net/56960d28-d1e6-4373-adb0-f805af2ac559/players/6b24a2c2bcdb38db0d63610d/cover.jpg",
+        "_external/cdn.converteai.net/56960d28-d1e6-4373-adb0-f805af2ac559/6b24a255e0b975fc4cb4ef6b/poster.jpg",
+        "_external/connect.facebook.net/en_US/fbevents.js",
+        "_external/cdn.converteai.net/1.mp4",
+        "_external/remote-debugger.internal.vturb.com/target.js",
+        "_external/images.converteai.net/00000/vturb.svg",
+        "_external/vturb.cloudflareaccess.com/cdn-cgi/access/verify-code/remote-debugger.internal.vturb-q-e48b828f9b.com"
+    ],
+    "errors": [
+        "https://subway-ganhos.vercel.app/assets/favicon.png: HTTP 404",
+        "https://scripts.converteai.net/smartplayer.js: HTTP 403",
+        "https://connect.facebook.net/signals/iwl.js: HTTP 500",
+        "https://connect.facebook.net/signals/iwl.js?pixel_id=: HTTP 500"
+    ]
+}
